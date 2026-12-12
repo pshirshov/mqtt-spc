@@ -29,7 +29,7 @@
           pname = "spc-mqtt";
           version = "0.2.0";
           src = ./.;
-          cargoHash = "sha256-+AuDiL8m/FFAaIrhrItt39ZXxFqh6qUpauuZbj9Lhf8=";
+          cargoHash = "sha256-qopEnSTKZpC1a+Bl14Su/ogaImV1xC12Ss5i28YNo+k=";
         };
       });
     };

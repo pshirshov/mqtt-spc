@@ -5,7 +5,7 @@ edition = "2024"
 
 [dependencies]
 tokio = { version = "1", features = ["full"] }
-rumqttc = "0.24"
+rumqttc = "0.25"
 aes = "0.9"
 roxmltree = "0.21"
 serde = { version = "1", features = ["derive"] }
